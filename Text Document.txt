@@ -1,0 +1,5 @@
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+json-server --watch db.json --port 5000
+
+cd "C:\Users\alisk\OneDrive\Desktop\Ind.Project"
+npm start

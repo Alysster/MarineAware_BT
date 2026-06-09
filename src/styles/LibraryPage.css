@@ -1,0 +1,495 @@
+/* Library Page Styles */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(145deg, #0d1b2a, #1b263b);
+  color: #ffffff;
+}
+
+.library-page {
+  padding: 20px;
+}
+
+.header {
+  background: #1b263b;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.header .btn {
+  position: absolute;
+  right: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #002244, #004488);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+  display: inline-block;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #003366, #0055aa);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+  transform: translateY(-3px);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.header h1 {
+  font-size: 40px;
+  color: #75b3e2;
+  margin: 0;
+  border: 4px solid transparent;
+}
+
+.ship-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.ship-card {
+  background: #1e3a57;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.ship-card h2 {
+  margin: 10px 0;
+  color: #64ffda;
+}
+
+.ship-card p {
+  color: #e0e0e0;
+}
+
+.ship-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Popup Styles */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: #1b263b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 500px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.popup-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.popup-image {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+/* Library Page */
+.library-page {
+  position: relative;
+  padding: 20px;
+}
+
+/* Contact Us Bookmark */
+.contact-bookmark {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background: #64b5f6; /* Light blue color */
+  width: 120px; /* Increased size */
+  height: 50px; /* Increased size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 5px 0 0 5px; /* Rounded left corners */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); /* Soft shadow */
+  transition: all 0.3s ease;
+}
+
+.contact-bookmark:hover {
+  transform: translateY(-50%) scale(1.05); /* Slight grow on hover */
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.5); /* Enhanced shadow */
+}
+
+/* Bookmark Label */
+.bookmark-label {
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+}
+
+/* Contact Us Popup Overlay */
+.contact-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75); /* Darker background with more opacity */
+  backdrop-filter: blur(5px); /* Adds a slight blur effect to the background */
+  z-index: 999; /* Ensure it appears above other content */
+}
+
+/* Contact Us Popup */
+.contact-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #1b263b;
+  color: white;
+  padding: 20px 90px; /* Compact padding */
+  border-radius: 10px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.9); /* Added strong shadow for popup */
+  z-index: 1000; /* Ensure popup is above the overlay */
+  width: 300px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.contact-popup h3 {
+  margin: 0 0 10px 0;
+  font-size: 27px;
+  color: #64b5f6; /* Highlighted title color */
+}
+
+.contact-popup p {
+  margin: 5px 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+
+/* Close Button */
+.contact-popup .close-popup {
+  margin-top: 15px;
+  padding: 8px 15px; /* Adjusted padding for smaller button */
+  background: #64ffda;
+  border: none;
+  color: #1b263b;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.contact-popup .close-popup:hover {
+  background: #52e6c1;
+}
+
+/* Category Tabs */
+.category-tabs {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.category-tab {
+  padding: 10px 15px;
+  background: #1b263b;
+  color: #64ffda;
+  border: 1px solid #64ffda;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.category-tab:hover {
+  background: #64ffda;
+  color: #1b263b;
+}
+
+.category-tab.active {
+  background: #64ffda;
+  color: #1b263b;
+  font-weight: bold;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Search + Add Row */
+.search-add-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 700px;
+  margin: 16px auto 0;
+}
+
+.lib-search-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.lib-search-input {
+  width: 100%;
+  padding: 9px 36px 9px 14px;
+  font-size: 14px;
+  border: 2px solid #2e4a6a;
+  border-radius: 25px;
+  background: rgba(13, 27, 42, 0.85);
+  color: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.lib-search-input::placeholder {
+  color: #7a9ab8;
+}
+
+.lib-search-input:focus {
+  border-color: #64b5f6;
+}
+
+.lib-search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #7a9ab8;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.lib-search-clear:hover {
+  color: #ffffff;
+}
+
+.add-ship-toggle {
+  padding: 9px 18px;
+  background: linear-gradient(135deg, #002244, #004488);
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.3);
+}
+
+.add-ship-toggle:hover {
+  background: linear-gradient(135deg, #003366, #0055aa);
+  transform: translateY(-2px);
+}
+
+.add-ship-toggle.active {
+  background: linear-gradient(135deg, #5a0000, #aa0000);
+}
+
+.add-ship-toggle.active:hover {
+  background: linear-gradient(135deg, #7a0000, #cc0000);
+}
+
+.add-ship-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  max-width: 900px;
+  margin: 14px auto 0;
+  padding: 16px;
+  background: rgba(13, 27, 42, 0.6);
+  border: 1px solid #2e4a6a;
+  border-radius: 10px;
+}
+
+.add-ship-form input,
+.add-ship-form select {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #2e4a6a;
+  border-radius: 5px;
+  outline: none;
+  background: #0d1b2a;
+  color: #ffffff;
+}
+
+.add-ship-form select option {
+  background: #1b263b;
+  color: #ffffff;
+}
+
+.add-ship-form button {
+  padding: 8px 16px;
+  background-color: #64ffda;
+  border: none;
+  color: #1b263b;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.add-ship-form button:hover {
+  background-color: #52e6c1;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.edit-button {
+  padding: 5px 10px;
+  background: #1a6fa8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-button:hover {
+  background: #1589cc;
+}
+
+.delete-button {
+  padding: 5px 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-button:hover {
+  background: #e63939;
+}
+
+.edit-modal {
+  max-height: 85vh;
+  overflow-y: auto;
+  width: 480px;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+  text-align: left;
+}
+
+.edit-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #aac4e0;
+  gap: 4px;
+}
+
+.edit-form input {
+  padding: 7px 10px;
+  border: 1px solid #2e4a6a;
+  border-radius: 5px;
+  background: #0d1b2a;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.edit-form input:focus {
+  border-color: #64b5f6;
+}
+
+.edit-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.save-button {
+  flex: 1;
+  padding: 8px;
+  background: #1a6fa8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.save-button:hover {
+  background: #1589cc;
+}
+
+.cancel-button {
+  flex: 1;
+  padding: 8px;
+  background: #3a3a3a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.cancel-button:hover {
+  background: #555;
+}
